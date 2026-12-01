@@ -13,7 +13,7 @@ Here is a screenshot of the app interface:
 
 Data and Ethics
 The dataset includes customer demographics, services subscribed, account information, and churn status. It has been preprocessed for missing values, categorical encoding, and feature scaling.
-Dataset Source: [Telco Customer Churn - Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
+Dataset Source: [Telco Customer Churn - Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn).
 
 This project uses the publicly available Telco Customer Churn dataset sourced from Kaggle / IBM Sample Data. The dataset contains customer demographic information, service subscriptions, account details, and churn labels.
 
